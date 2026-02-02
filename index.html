@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Valentine ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #4a4a4a;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 85%;
+            text-align: center;
+            z-index: 1;
+            animation: fadeIn 2s ease-in;
+        }
+        .highlight { color: #ff4d6d; font-weight: bold; font-size: 1.2rem; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .heart { position: fixed; top: -10%; font-size: 20px; z-index: 0; animation: fall linear infinite; }
+        @keyframes fall { to { transform: translateY(110vh) translateX(20px); } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>Knock knock… 🚪💬</p>
+        <p>Is the door to your heart open? 😌💖<br>Because I’m standing here with a very important question…</p>
+        <p>Not small… Not simple…<br>And definitely not normal 😳</p>
+        <p class="highlight">🌹 Will you be my Valentine? 🌹</p>
+        <p>If Yes → Send ❤️<br>If No → I’ll pretend I didn’t see it and ask you again 😌</p>
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+        <p>But let me be honest for a second…<br>Out of all the people in the world,<br><span class="highlight">I still choose you 🥺💗</span></p>
+        <p>So be careful with your reply…<br>Because one message from you<br>can make my whole February beautiful 😌💕</p>
+        <p>And btw… I already saved your name as<br><strong>“My Valentine”</strong> in my heart 😏❤️</p>
+    </div>
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            heart.style.opacity = Math.random();
+            document.body.appendChild(heart);
+            setTimeout(() => { heart.remove(); }, 5000);
+        }
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
